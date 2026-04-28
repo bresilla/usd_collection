@@ -1,0 +1,5 @@
+# Files exceeding GitHub's 100 MB hard limit. Add to Git LFS later
+# if you want full coverage; for now they ship out-of-band — re-run
+# `u2u to-usd --flat --usdc` from the matching `urdf_collection`
+# entry to regenerate locally.
+matlab/movo_description/movo.usdc
